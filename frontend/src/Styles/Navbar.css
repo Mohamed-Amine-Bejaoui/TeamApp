@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600&display=swap");
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 0 28px;
+  height: 60px;
+  background: #111318;
+  border-bottom: 1px solid #252830;
+  font-family: "DM Sans", sans-serif;
+}
+
+.navbar-logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 24px;
+  color: #e8f43a;
+  letter-spacing: 2px;
+  margin-right: 16px;
+  white-space: nowrap;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.navbar-link {
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.navbar-link:hover {
+  color: #f0f2f5;
+  background: #1a1d24;
+}
+
+.navbar-link--active {
+  color: #e8f43a;
+  background: rgba(232, 244, 58, 0.08);
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+}
+
+.navbar-user {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f0f2f5;
+}
+
+.navbar-logout {
+  background: transparent;
+  border: 1px solid #252830;
+  border-radius: 8px;
+  color: #6b7280;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.navbar-logout:hover {
+  color: #f43a3a;
+  border-color: rgba(244, 58, 58, 0.4);
+  background: rgba(244, 58, 58, 0.07);
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .navbar {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .navbar-logo {
+    margin-right: 0;
+  }
+
+  .navbar-link {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+
+  .navbar-user {
+    display: none;
+  }
+}
